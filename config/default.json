@@ -1,0 +1,4 @@
+{
+  "mongoURI": "mongodb+srv://jayvasoya02:SWS-ccj7RKagcZv@mytubecluster.2ac4n1y.mongodb.net/drawboard?retryWrites=true&w=majority&appName=mytubecluster",
+  "jwtSecret": "jay_super_secure_jwt_key_2025"
+}
